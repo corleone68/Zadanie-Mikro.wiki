@@ -38,8 +38,8 @@ Timetable
 
 
 #### C code
-I think you should use an
-`<addr>` element here instead
+In this section i will shown you inline code section
+`<addr>`  and multiple line code section
 
 
     float vzd;
