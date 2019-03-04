@@ -9,8 +9,11 @@ Well i just wanna say how much i like this course. Microprocessors are extremely
 #### Quotation
 In this special section i wanna quote somebody:
 >Train like an athlete,
+>
 >eat like a nutritionist,
+>
 >sleep like a baby,
+>
 >win like a champion.
 
 
