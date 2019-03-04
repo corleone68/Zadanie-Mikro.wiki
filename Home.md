@@ -36,7 +36,8 @@ Timetable
 
 
 
-
+#### PDF File
+Here you can download [PDF][pdf] file describing sensor **BOSCH BMP280**
 #### C code
 In this section i will shown you inline code section
 `<addr>`  and multiple line code section
@@ -59,3 +60,4 @@ In this section i will shown you inline code section
 
 
 [nhl]:https://www.nhl.com/
+[pdf]:https://github.com/corleone68/Zadanie-Mikro/raw/master/Bosch%20BMP280.pdf
