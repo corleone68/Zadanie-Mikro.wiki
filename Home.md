@@ -16,6 +16,12 @@ In this special section i wanna quote somebody:
 >
 >win like a champion.
 
+#### Receipts
+Habits
+* Eating
+* Sleeping
+* Traning
+
 #### Images
 
 [nhl]:https://www.nhl.com/
