@@ -20,8 +20,16 @@ In this special section i wanna quote somebody:
 Habits
 * Eating
 	* healthy
+	* supplements
 * Sleeping
-* Traning
+* Training
+
+Timetable
+1. Wake up
+2. Eat
+3. School
+4. Train
+5. Live your life
 
 #### Images
 
