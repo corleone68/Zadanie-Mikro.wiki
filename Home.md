@@ -9,4 +9,4 @@ Well i just wanna say how much i like this course. Microprocessors are extremely
 
 
 
-[nhl]:www.nhl.com
+[nhl]:https://www.nhl.com/
