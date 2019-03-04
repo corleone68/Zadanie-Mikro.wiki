@@ -39,7 +39,7 @@ Timetable
 
 #### C code
 
-`<
+
 
     float vzd;
     float spot;
@@ -54,6 +54,7 @@ Timetable
     printf("vasa spotreba je %f \n",spoty);
     return 0;
 
-`>
+
+
 
 [nhl]:https://www.nhl.com/
