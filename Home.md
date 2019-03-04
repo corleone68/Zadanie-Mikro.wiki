@@ -55,8 +55,11 @@ In this section i will shown you inline code section
     spoty= vzd/spot;
     printf("vasa spotreba je %f \n",spoty);
     return 0;
-
-
+#### Standings
+| Standings         | Pts     |
+| :----------- | :------: |
+| NY Islanders | 81 | 
+| other teams         | 0     | 
 
 
 [nhl]:https://www.nhl.com/
