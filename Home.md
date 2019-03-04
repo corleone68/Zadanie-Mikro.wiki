@@ -32,7 +32,7 @@ Timetable
 5. Live your life
 
 #### Images
-
+![This is Islanders logo][image]
 
 
 
@@ -61,6 +61,6 @@ In this section i will shown you inline code section
 | NY Islanders      | 81       | 
 | other teams       | 0        | 
 
-
+[image]:https://github.com/corleone68/Zadanie-Mikro/raw/master/NYI.jpeg
 [nhl]:https://www.nhl.com/
 [pdf]:https://github.com/corleone68/Zadanie-Mikro/raw/master/Bosch%20BMP280.pdf
