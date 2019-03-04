@@ -19,7 +19,7 @@ In this special section i wanna quote somebody:
 #### Receipts
 Habits
 * Eating
- * healthy
+	* healthy
 * Sleeping
 * Traning
 
