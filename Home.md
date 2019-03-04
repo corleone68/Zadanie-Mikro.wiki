@@ -33,4 +33,31 @@ Timetable
 
 #### Images
 
+
+
+
+
+#### C code
+
+`<
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    float vzd;
+    float spot;
+    float spoty;
+    printf("zadajte prejdenu vzdialenost\n");
+
+    scanf("%f",&vzd);
+
+    printf("zadajte vasu spotrebu\n");
+    scanf("%f",&spot);
+    spoty= vzd/spot;
+    printf("vasa spotreba je %f \n",spoty);
+    return 0;
+}
+`>
+
 [nhl]:https://www.nhl.com/
